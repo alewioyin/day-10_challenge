@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="A simple personal CV website.">
+    <meta name="author" content="Alewi Rhoda">
+    <title> Alewi Rhoda | Contact</title>
+    <link rel="icon" href="../images/logo.png" type="image/png">
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <header>
+        <h1 id="main-title">Alewi Rhoda</h1>
+        <p>Frontend Developer</p>
+        <nav>
+            <a href="../index.html">Home</a>
+            <a href="education.html">Education</a>
+            <a href="#">Contact</a>
+        </nav>
+    </header>
+
+    <main>
+        <section id="form" class="card">
+            <h2>Contact Me</h2>
+            <p>Feel free to reach out to me through any of the following channels:</p>
+
+            <form action="#" method="post">
+                <fieldset>
+                    <legend>Contact Form</legend>
+
+                    <!-- Full name field -->
+                    <label for="fullname">Full Name:</label>
+                    <input type="text" id="fullname" name="fullname" placeholder="Enter your full name" required>
+
+                        <br> <br>
+                        
+                    <!-- Email field -->
+                    <label for="email">Email Address:</label>
+                    <input type="email" id="email" name="email" placeholder="Enter your email address" required>
+
+                        <br> <br>
+                    
+                    <!-- Reason -->
+                     <label for="reason">Reason for Contact</label>
+                     <select name="reason" id="reason" required>
+                        <option value="">Select a reason</option>
+                        <option value="job">Job Opportunity</option>
+                        <option value="collaborate">Collaboration</option>
+                        <option value="enquiry">General Enquiry</option>
+                        <option value="other">Other</option>
+                     </select>
+
+                        <br> <br>
+
+                    <!-- Message field -->
+                    <label for="message">Message</label>
+                    <textarea id="message" name="message" placeholder="Write your message... " rows="5" cols="30" required></textarea>
+
+                    <br> <br>
+
+                    <button type="submit">Send Message</button>
+                    <button type="reset">Reset</button>
+                </fieldset>
+            </form>
+
+            <strong>OR</strong>
+
+            <p>You can also reach me through the following channels:</p>
+            <ul>
+                <li>Email: <a href="mailto:rhodalewi@gmail.com">rhodalewi@gmail.com</a></li>
+                <li>Phone: <a href="tel:+2349023681287">09023681287</a> </li>
+                <li>LinkedIn: <a href="https://www.linkedin.com/in/rhodalewi/" target="_blank" rel="noopener noreferrer">rhodalewi/</a></li>
+                <li>Github:  <a href="https://github.com/rhodalewi" target="_blank" rel="noopener noreferrer">Alewi Rhoda</a></li>
+            </ul>
+        </section>
+
+         
+         
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Alewi Rhoda. All rights reserved.</p>
+    </footer>
+</body>
+</html>
