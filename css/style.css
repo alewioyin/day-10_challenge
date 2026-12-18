@@ -3,36 +3,61 @@
 }
 
 body {
-    background-color: #f4f7fb
-}
-
-h1 {
-    font-size: 2rem;
-}
-
-p {
+    background-color: #F4F7FA;
+    color: hsl(215, 25%, 27%);
+    font-family: "Inter", sans-serif;
     font-size: 1rem;
 }
 
-.card {
-    background-color: white;
-    padding: 0.5rem;
+h1, h2, h3 {
+    font-family: "Plus Jakarta Sans", sans-serif;
+    color: #243a52;
+    letter-spacing: 0.05rem;
+}
+
+.hero {
+    background-image: url('../images/hero-img.jfif');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    padding: 2rem;
+    text-align: center;
+    color: rgb(255, 255, 255); 
 }
 
 #main-title {
+    font-size: 2rem;
     text-transform: uppercase;
+    color: #FFFFFF;
 }
 
-h1, h2, h3 {
-    color: #0b2a6b;
-    font-family: Arial, Helvetica, sans-serif;
+p {
+    font-size: 0.875rem;
+    line-height: 1.6;
+}
+
+ul li, ol li {
+    line-height: 1.6;
 }
 
 nav a {
-    text-decoration: none;
-    color:crimson;
+    color: #FFFFFF;
+    font-weight: 500;
+    font-size: 0.875rem;
 }
 
-nav a:hover {
-    text-decoration: underline;
+a:hover {
+    text-decoration: none;
+}
+
+.top {
+    color: #243B53;
+    font-weight:500;
+}
+
+footer {
+    background-color:#2C7A7B;
+    color: hsl(0, 0%, 100%);
+    padding: 1rem;
+    text-align: center;
 }
